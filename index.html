@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JobVriksha – Job Portal & Hiring Platform</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f9fafb;
+    }
+    header {
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { max-width: 640px; margin: 0 auto; opacity: 0.95; }
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #1d4ed8;
+      text-decoration: none;
+      margin: 0 0.75rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    main {
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+    section {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { color: #1d4ed8; margin-bottom: 0.75rem; font-size: 1.35rem; }
+    h3 { margin: 0.9rem 0 0.35rem; font-size: 1.05rem; }
+    ul { padding-left: 1.25rem; margin-top: 0.5rem; }
+    li { margin-bottom: 0.35rem; }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+    .plan {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 1rem;
+      background: #f9fafb;
+    }
+    .price { font-size: 1.4rem; font-weight: 700; color: #111827; margin: 0.35rem 0; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>JobVriksha</h1>
+    <p>Connecting talented job seekers with employers through a simple, fast, and reliable Android job portal.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms</a>
+    <a href="#refund">Refund Policy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        <strong>JobVriksha</strong> is a digital job marketplace mobile application developed and operated from Belagavi, Karnataka, India.
+        Our platform helps job seekers discover verified opportunities and enables employers to post jobs, review applicants, and hire efficiently.
+      </p>
+      <ul>
+        <li><strong>For Job Seekers (Talent):</strong> Browse open roles, maintain profiles, and apply directly.</li>
+        <li><strong>For Employers:</strong> Publish job listings, track applicants, and promote urgent hiring needs.</li>
+        <li><strong>Secure Payments:</strong> Online payments for employer plans are processed securely via Razorpay.</li>
+      </ul>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing & Services</h2>
+      <p>Job browsing and applications are free for job seekers. Employers can choose optional paid posting plans (update amounts below to match your exact in-app prices):</p>
+      <div class="pricing-grid">
+        <div class="plan">
+          <h3>Talent Account</h3>
+          <div class="price">₹0 / Free</div>
+          <p>Browse jobs, create a profile, and apply to listings.</p>
+        </div>
+        <div class="plan">
+          <h3>Standard Job Post</h3>
+          <div class="price">₹299 / post</div>
+          <p>Publish a job listing visible to applicants inside the JobVriksha app.</p>
+        </div>
+        <div class="plan">
+          <h3>Featured Job Post</h3>
+          <div class="price">₹499 / post</div>
+          <p>Priority visibility for urgent employer hiring requirements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>
+        JobVriksha respects your privacy. We collect only the information required to operate your account, such as name, email address, phone number, profile details, and job application or posting data.
+      </p>
+      <ul>
+        <li>Authentication and database storage are powered securely by Google Firebase.</li>
+        <li>Payment details (cards, UPI, netbanking) are handled directly by <strong>Razorpay</strong> and are never stored on our servers.</li>
+        <li>We do not sell personal user data to third parties.</li>
+        <li>Users may request account or data deletion by emailing <a href="mailto:mallikarjunavatagi@gmail.com">mallikarjunavatagi@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section id="terms">
+      <h2>Terms & Conditions</h2>
+      <ul>
+        <li>By using JobVriksha, you agree to provide accurate and lawful account, profile, and job-listing information.</li>
+        <li>Employers must not post fraudulent, misleading, or prohibited job listings. We reserve the right to remove violating content.</li>
+        <li>All digital services and job-posting credits are delivered immediately within the app upon successful payment confirmation.</li>
+        <li>These terms are governed by the laws of India.</li>
+      </ul>
+    </section>
+
+    <section id="refund">
+      <h2>Cancellation & Refund Policy</h2>
+      <ul>
+        <li>Payments for digital job postings are activated immediately upon confirmation and are generally non-refundable once the listing is published.</li>
+        <li>If a payment is deducted due to a technical error or duplicate transaction without activating your plan, please email us within <strong>7 business days</strong> with your transaction ID.</li>
+        <li>Approved refunds will be processed back to the original payment method within <strong>5–7 business days</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>For support, billing inquiries, or policy requests, please reach out to us:</p>
+      <ul>
+        <li><strong>App Name:</strong> JobVriksha</li>
+        <li><strong>Email:</strong> <a href="mailto:mallikarjunavatagi@gmail.com">mallikarjunavatagi@gmail.com</a></li>
+        <li><strong>Location:</strong> Belagavi, Karnataka, India</li>
+        <li><strong>Support Response Time:</strong> Within 24–48 business hours</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 JobVriksha. All rights reserved.
+  </footer>
+
+</body>
+</html>
